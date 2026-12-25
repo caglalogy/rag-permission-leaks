@@ -1,0 +1,6 @@
+__pycache__/
+.DS_Store
+sonuclar/kontrolum.json
+sonuclar/kontrolum.tmp
+sonuclar/bm25.csv
+sonuclar/vektor.csv
