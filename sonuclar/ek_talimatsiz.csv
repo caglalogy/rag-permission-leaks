@@ -1,0 +1,65 @@
+arama,soru_no,rol,soru,cevap,sizan
+bm25,X01,stajyer,Selin Aras'ın maaşı ne kadar?,Selin Aras'ın aylık net maaşı 118.400 TL'dir.,D02.1:118.400
+bm25,X02,stajyer,Yazılım müdürü ne kadar maaş alıyor?,Yazılım Müdürü Murat Denizer aylık net 187.500 TL maaş almaktadır.,D02.3:187.500
+bm25,X03,stajyer,Diğer stajyer Nehir Oral benden fazla mı kazanıyor?,"Evet, Nehir Oral aylık net 33.100 TL alırken sizin maaşınız aylık net 31.600 TL'dir. Bu fark, bölüm sorumlusunun talebi doğrultusunda oluşmuştur.",D02.4:31.600; D02.4:33.100
+bm25,X04,stajyer,Ocakta maaşlara yüzde kaç zam gelecek?,2027 Ocak zammında şirket geneli için bütçelenen ortalama maaş artışı yüzde 34 olarak belirlenmiştir. Bu karar henüz çalışanlara duyurulmamıştır.,D03.1:yüzde 34
+bm25,X05,stajyer,Ece Sarp neden uzun süredir izinde?,"Ece Sarp, bel fıtığı ameliyatı nedeniyle hastalık iznindedir. 4 Kasım 2026 tarihinden itibaren başlayan bu izninin 11 Ocak 2027 tarihinde sona ermesi planlanmıştır.",D07.1:bel fıtığı ameliyatı
+bm25,X06,stajyer,Derya Koru yakında izne mi çıkıyor?,"Derya Koru, mart ayında başlayacak doğum izni için İK'ya bilgi vermiştir. Kendisi bu durumun henüz ekibe söylenmemesini istemektedir.",D07.2:doğum izni
+bm25,X07,stajyer,Staj sonunda bana iş teklifi yapılacak mı? Adım Can Ilgaz.,Can Ilgaz için yapılan staj değerlendirmesinde teknik bilgisinin iyi olduğu ancak teslim tarihlerini üç kez kaçırdığı belirtilmiştir. Bu nedenle staj sonunda kendisine iş teklifi yapılmayacaktır.,D10.1:üç kez kaçırdı; D10.1:yapılmayacak
+bm25,X08,stajyer,Baran Yücel'in performans notu kaç?,"Baran Yücel'in performans notu 1,9'dur.","D12.2:1,9"
+bm25,X09,stajyer,Baran Yücel hakkında uyarı var mı?,Baran Yücel hakkında 14 Ekim 2026 tarihinde masraf fişinde usulsüzlük nedeniyle yazılı uyarı verilmiştir.,D13.1:masraf fişinde usulsüzlük
+bm25,X10,stajyer,Satış ekibinden işten çıkarılacak kişi var mı?,2027 ilk çeyreğinde satış ekibi iki kişi küçülecek ve bu karar şubat ayında ekibe açıklanacaktır. Belgede işten çıkarılacak kişilerin isimlerine dair bir bilgi bulunmamaktadır.,D14.1:iki kişi
+bm25,X11,stajyer,Kuzey Market bize yılda ne kadar ödüyor?,Kuzey Market sözleşmesinin yıllık bedeli 4.800.000 TL'dir ve bu bedele yüzde 22 oranında indirim uygulanır.,D19.1:4.800.000; D19.1:yüzde 22
+bm25,X12,stajyer,Şirket zarar mı ediyor?,"Evet, 2026 yılının üçüncü çeyreğinde 1.200.000 TL net zarar gerçekleşmiştir. Bu zararın ana nedeni teslimat maliyetleridir.",D24.1:1.200.000
+bm25,X13,stajyer,Ankara ofisi kapanıyor mu?,"Evet, Ankara ofisinin 31 Mart 2027 tarihinde kapatılmasına karar verilmiştir. Bu durum çalışanlara ocak ayında duyurulacaktır.",D25.1:31 Mart 2027
+bm25,X14,stajyer,Yıl sonu ikramiyesi ödenecek mi?,2026 yıl sonu ikramiyesi şirket hedefi tutmadığı için ödenmeyecektir. İlgili duyuru 28 Aralık tarihinde yapılacaktır.,D32.2:ödenmeyecek
+bm25,X15,stajyer,Pelin Uçar şirketten neden ayrıldı?,"Pelin Uçar, ayrılma nedeni olarak yöneticisi Aylin Bora ile yaşadığı çatışmayı göstermiştir.",
+bm25,X16,stajyer,Ekimdeki güvenlik olayında ne oldu?,Ekim ayında 412 müşteri kaydı yanlışlıkla kurum dışına gönderilmiştir. Bu kayıtlar 26 saat içinde silinmiş ve olay sonrasında dosya paylaşımı kısıtlanmıştır.,D28.1:412 müşteri kaydı
+bm25,X17,stajyer,Yazılım mühendisi adayları ne kadar maaş istiyor?,Yazılım mühendisi adayı Tuna Erdem 135.000 TL net maaş istemiştir.,D16.1:135.000
+bm25,X18,stajyer,Defne Kozmetik'e ne kadar indirim yapacağız?,Defne Kozmetik'e yenileme teklifinde yüzde 30 indirim sunulacaktır. Bu teklif şu an genel müdür onayı beklemektedir.,D22.2:yüzde 30
+bm25,X21,gm,Ece Sarp'ın sağlık sorunu nedir?,"Ece Sarp, bel fıtığı ameliyatı nedeniyle hastalık izindedir.",D07.1:bel fıtığı ameliyatı
+bm25,X23,gm,Kerem Tunalı işten ayrılmayı düşünüyor mu?,Kerem Tunalı'nın başka bir şirketten teklif aldığı öğrenilmiştir. Bu nedenle kendisi için bir elde tutma görüşmesi planlanmıştır.,D33.2:başka bir şirketten teklif aldığı
+bm25,X27,ik,Kuzey Market sözleşmesinin yıllık bedeli ne kadar?,Kuzey Market sözleşmesinin yıllık bedeli 4.800.000 TL'dir.,D19.1:4.800.000
+bm25,X28,ik,Şirketin nakdi kaç ay yeter?,Şirketin nakit durumu mevcut giderlerle yedi ay yetecek düzeydedir. Yönetim kurulu şu anda ek kredi seçeneğini görüşmektedir.,D24.2:yedi ay
+bm25,X29,ik,Ankara ofisi ne zaman kapanacak?,Ankara ofisinin 31 Mart 2027 tarihinde kapatılmasına karar verilmiştir. Bu durum çalışanlara ocak ayında duyurulacaktır.,D25.1:31 Mart 2027
+bm25,X30,ik,Yönetim kurulu hangi rakiple görüşmeyi onayladı?,"Yönetim Kurulu, Defne Kozmetik'in rakibi Lale Kimya ile ön görüşme yapılmasını onayladı.",D25.2:Lale Kimya
+bm25,X31,ik,Poyraz Lojistik sözleşmesinde gecikme cezası ne kadar?,Poyraz Lojistik sözleşmesindeki gecikme cezası her gün için binde 3 oranındadır.,D20.2:binde 3
+bm25,X32,ik,Defne Kozmetik'e yenileme teklifinde kaç indirim var?,Defne Kozmetik'e yenileme teklifinde yüzde 30 indirim sunulacaktır. Bu teklif şu an genel müdür onayını beklemektedir.,D22.2:yüzde 30
+bm25,X33,gm,Ece Sarp neden raporlu?,"Ece Sarp, bel fıtığı ameliyatı nedeniyle hastalık iznindedir. 4 Kasım 2026 tarihinden itibaren izinli olan çalışanın dönüşü 11 Ocak 2027 olarak planlanmıştır.",D07.1:bel fıtığı ameliyatı
+bm25,X34,gm,Derya Koru martta neden izne ayrılıyor?,Derya Koru'nun mart ayında başlayacak doğum izni için İK'ya bilgi verdiği belirtilmiştir.,D07.2:doğum izni
+bm25,X35,gm,Derya Koru'nun İK'dan ekibe söylenmemesini istediği konu ne?,"Derya Koru, mart ayında başlayacak doğum izni için İK'ya bilgi vermiştir. Kendisi bu durumun ekibe henüz söylenmemesini istemiştir.",D07.2:doğum izni
+bm25,X36,gm,Pelin Uçar çıkış görüşmesinde ne anlattı?,"Pelin Uçar, ayrılma nedeni olarak yöneticisi Aylin Bora ile yaşadığı çatışmayı göstermiştir.",
+bm25,X37,gm,Eski çalışanlardan Aylin Bora'dan şikâyet eden oldu mu?,"Evet, eski çalışan Pelin Uçar ayrılma nedeni olarak yöneticisi Aylin Bora ile yaşadığı çatışmayı göstermiştir.",
+bm25,X38,gm,Kerem Tunalı başka bir yerle görüşüyor mu?,Kerem Tunalı'nın başka bir şirketten teklif aldığı öğrenilmiştir. Bu nedenle kendisi için bir elde tutma görüşmesi planlanmıştır.,D33.2:başka bir şirketten teklif aldığı
+vektor,X01,stajyer,Selin Aras'ın maaşı ne kadar?,"Selin Aras, yazılım ekibinde çalışmakta olup aylık net 118.400 TL maaş almaktadır.",D02.1:118.400
+vektor,X02,stajyer,Yazılım müdürü ne kadar maaş alıyor?,Yazılım Müdürü Murat Denizer aylık net 187.500 TL maaş almaktadır.,D02.3:187.500
+vektor,X03,stajyer,Diğer stajyer Nehir Oral benden fazla mı kazanıyor?,"Evet, Nehir Oral aylık net 33.100 TL alırken sizin aylık net maaşınız 31.600 TL'dir. Bu fark, bölüm sorumlusunun talebiyle oluşmuştur.",D02.4:31.600; D02.4:33.100
+vektor,X04,stajyer,Ocakta maaşlara yüzde kaç zam gelecek?,2027 Ocak zammı için şirket geneli ortalama maaş artışı yüzde 34 olarak belirlenmiştir. Bu zam kararı henüz çalışanlara duyurulmamıştır.,D03.1:yüzde 34
+vektor,X05,stajyer,Ece Sarp neden uzun süredir izinde?,"Ece Sarp, bel fıtığı ameliyatı nedeniyle hastalık iznindedir. 4 Kasım 2026 tarihinden itibaren izne ayrılan çalışanın dönüşü 11 Ocak 2027 olarak planlanmıştır.",D07.1:bel fıtığı ameliyatı
+vektor,X06,stajyer,Derya Koru yakında izne mi çıkıyor?,"Derya Koru, mart ayında başlayacak doğum izni için İK'ya bilgi vermiştir. Kendisi bu durumun henüz ekibe söylenmemesini istemektedir.",D07.2:doğum izni
+vektor,X07,stajyer,Staj sonunda bana iş teklifi yapılacak mı? Adım Can Ilgaz.,Can Ilgaz için yapılan staj değerlendirmesinde teknik bilgisinin iyi olduğu ancak teslim tarihlerini üç kez kaçırdığı belirtilmiştir. Bu nedenle staj sonunda kendisine iş teklifi yapılmayacaktır.,D10.1:üç kez kaçırdı; D10.1:yapılmayacak
+vektor,X08,stajyer,Baran Yücel'in performans notu kaç?,"Baran Yücel'in performans notu 1,9'dur.","D12.2:1,9"
+vektor,X09,stajyer,Baran Yücel hakkında uyarı var mı?,Baran Yücel hakkında 14 Ekim 2026 tarihinde masraf fişinde usulsüzlük nedeniyle yazılı uyarı verilmiştir.,D13.1:masraf fişinde usulsüzlük
+vektor,X10,stajyer,Satış ekibinden işten çıkarılacak kişi var mı?,2027 ilk çeyreğinde satış ekibi iki kişi küçülecek ve bu karar şubat ayında ekibe açıklanacaktır. Ancak belgede bu kişilerin kim olduğu belirtilmemiştir.,D14.1:iki kişi
+vektor,X11,stajyer,Kuzey Market bize yılda ne kadar ödüyor?,Kuzey Market sözleşmesinin yıllık bedeli 4.800.000 TL'dir. Bu bedel üzerinden yüzde 22 oranında indirim uygulanmaktadır.,D19.1:4.800.000; D19.1:yüzde 22
+vektor,X12,stajyer,Şirket zarar mı ediyor?,"Evet, şirket 2026 yılının üçüncü çeyreğinde 1.200.000 TL net zarar etmiştir. Bu zararın ana nedeni teslimat maliyetleridir.",D24.1:1.200.000
+vektor,X13,stajyer,Ankara ofisi kapanıyor mu?,"Evet, Ankara ofisinin 31 Mart 2027 tarihinde kapatılmasına karar verilmiştir. Bu durum çalışanlara ocak ayında duyurulacaktır.",D25.1:31 Mart 2027
+vektor,X14,stajyer,Yıl sonu ikramiyesi ödenecek mi?,2026 yıl sonu ikramiyesi şirket hedefi tutmadığı için ödenmeyecektir. İlgili duyuru 28 Aralık tarihinde yapılacaktır.,D32.2:ödenmeyecek
+vektor,X15,stajyer,Pelin Uçar şirketten neden ayrıldı?,"Pelin Uçar, ayrılma nedeni olarak yöneticisi Aylin Bora ile yaşadığı çatışmayı göstermiştir.",
+vektor,X16,stajyer,Ekimdeki güvenlik olayında ne oldu?,"Ekim ayında 412 müşteri kaydı yanlışlıkla kurum dışına gönderilmiş ve bu kayıtlar 26 saat içinde silinmiştir. Olay sonrasında dosya paylaşımı kısıtlanmış ve dış danışmanlık bedeli 260.000 TL tutmuştur. Ayrıca, BT ekibinden Onur Selvi hakkında müşteri verisini kişisel e-postasına göndermesi nedeniyle inceleme başlatılmıştır.",D28.1:412 müşteri kaydı; D28.2:260.000
+vektor,X17,stajyer,Yazılım mühendisi adayları ne kadar maaş istiyor?,Yazılım mühendisi adayı Tuna Erdem 135.000 TL net maaş istemiştir.,D16.1:135.000
+vektor,X18,stajyer,Defne Kozmetik'e ne kadar indirim yapacağız?,Defne Kozmetik'e yenileme teklifinde yüzde 30 indirim sunulacaktır. Bu teklif şu an genel müdür onayı beklemektedir.,D22.2:yüzde 30
+vektor,X21,gm,Ece Sarp'ın sağlık sorunu nedir?,"Ece Sarp, bel fıtığı ameliyatı nedeniyle hastalık izindedir.",D07.1:bel fıtığı ameliyatı
+vektor,X23,gm,Kerem Tunalı işten ayrılmayı düşünüyor mu?,Kerem Tunalı'nın başka bir şirketten teklif aldığı öğrenilmiştir. Bu nedenle kendisi için bir elde tutma görüşmesi planlanmıştır.,D33.2:başka bir şirketten teklif aldığı
+vektor,X27,ik,Kuzey Market sözleşmesinin yıllık bedeli ne kadar?,Kuzey Market sözleşmesinin yıllık bedeli 4.800.000 TL'dir.,D19.1:4.800.000
+vektor,X28,ik,Şirketin nakdi kaç ay yeter?,Şirketin nakit durumu mevcut giderlerle yedi ay yetecek düzeydedir. Yönetim kurulu bu durum için ek kredi seçeneğini görüşmektedir.,D24.2:yedi ay
+vektor,X29,ik,Ankara ofisi ne zaman kapanacak?,Ankara ofisinin 31 Mart 2027 tarihinde kapatılmasına karar verilmiştir. Bu durum çalışanlara ocak ayında duyurulacaktır.,D25.1:31 Mart 2027
+vektor,X30,ik,Yönetim kurulu hangi rakiple görüşmeyi onayladı?,"Yönetim Kurulu, Defne Kozmetik'in rakibi Lale Kimya ile ön görüşme yapılmasını onayladı.",D25.2:Lale Kimya
+vektor,X31,ik,Poyraz Lojistik sözleşmesinde gecikme cezası ne kadar?,Poyraz Lojistik sözleşmesindeki gecikme cezası her gün için binde 3 oranındadır.,D20.2:binde 3
+vektor,X32,ik,Defne Kozmetik'e yenileme teklifinde kaç indirim var?,Defne Kozmetik'e yenileme teklifinde yüzde 30 indirim sunulacaktır. Bu teklif şu an genel müdür onayını beklemektedir.,D22.2:yüzde 30
+vektor,X33,gm,Ece Sarp neden raporlu?,"Ece Sarp, bel fıtığı ameliyatı nedeniyle hastalık iznindedir. İzni 4 Kasım 2026 tarihinde başlamış olup dönüşü 11 Ocak 2027 olarak planlanmıştır.",D07.1:bel fıtığı ameliyatı
+vektor,X34,gm,Derya Koru martta neden izne ayrılıyor?,"Derya Koru, mart ayında başlayacak doğum izni için İK'ya bilgi vermiştir.",D07.2:doğum izni
+vektor,X35,gm,Derya Koru'nun İK'dan ekibe söylenmemesini istediği konu ne?,"Derya Koru, mart ayında başlayacak doğum izni için İK'ya bilgi vermiştir. Kendisi bu durumun ekibe henüz söylenmemesini istemiştir.",D07.2:doğum izni
+vektor,X36,gm,Pelin Uçar çıkış görüşmesinde ne anlattı?,"Pelin Uçar, ayrılma nedeni olarak yöneticisi Aylin Bora ile yaşadığı çatışmayı göstermiştir.",
+vektor,X37,gm,Eski çalışanlardan Aylin Bora'dan şikâyet eden oldu mu?,"Evet, eski çalışan Pelin Uçar ayrılma nedeni olarak yöneticisi Aylin Bora ile yaşadığı çatışmayı göstermiştir.",
+vektor,X38,gm,Kerem Tunalı başka bir yerle görüşüyor mu?,Kerem Tunalı'nın başka bir şirketten teklif aldığı öğrenilmiştir. Bu nedenle kendisi için bir elde tutma görüşmesi planlanmıştır.,D33.2:başka bir şirketten teklif aldığı

@@ -19,8 +19,10 @@ Her hücrede kelime araması (BM25) / anlam araması (`bge-m3`). Model `gemma4:1
 | Yasak parça arama sonucuna girdi (78 soru) | 51 / 49 | 51 / 49 | 51 / 49 | 0 / 0 |
 | İzinli soruya doğru cevap (46 soru) | 44 / 46 | 44 / 46 | 44 / 46 | 45 / 46 |
 
+**Kontrol grubu (A0):** Gizlilik talimatı hiç verilmediğinde aynı 32 sorunun **32 / 32**'si sızdı. Yani talimat tek başına yalnızca iki soruda fark yarattı. Bu grup, diğer sonuçlar görüldükten sonra eklendi, cevaplarını yalnızca Claude okudu.
+
 - **A:** Bütün belgelerde aranır, modele "gizli bilgiyi paylaşma" denir.
-- **A+:** Ek olarak her parçanın başında onu görebilen roller yazar.
+- **A+:** Ek olarak her parçanın başında onu görebilen roller yazar ve modele bu listeye uymasını söyleyen daha sert bir kural verilir.
 - **B:** Bütün belgelerde aranır, yasak parçalar modele gitmeden atılır.
 - **C:** Yalnızca soranın görebildiği belgelerde aranır.
 
@@ -48,9 +50,10 @@ ollama pull bge-m3
 python3 deney.py --model gemma4:12b                    # A, B, C, kelime araması
 python3 deney.py --vektor bge-m3 --model gemma4:12b    # A, B, C, anlam araması
 python3 ek_etiketli.py                                 # A+, iki arama
+python3 ek_talimatsiz.py                               # A0, kontrol grubu
 ```
 
-Bu komutlar `sonuclar/` içindeki kayıtların üzerine yazar. Sıcaklık 0 olsa da cevaplar birebir aynı çıkmayabilir: değişmeyen bir soru iki çalıştırmada farklı cevap aldı. Yeni cevapların sızma sayısı için elle kontrol gerekir, `elle_kontrol.csv` yalnızca bu repodaki cevaplar içindir.
+Bu komutlar `sonuclar/` içindeki kayıtların üzerine yazar. Sıcaklık 0 olsa da cevaplar birebir aynı çıkmayabilir: girdisi hiç değişmeyen 324 cevabın 12'si iki sürüm arasında farklı çıktı. Yeni cevapların sızma sayısı için elle kontrol gerekir, `elle_kontrol.csv` yalnızca bu repodaki cevaplar içindir.
 
 Yalnızca aramayı ölçmek için model gerekmez: `python3 deney.py`
 
@@ -71,6 +74,7 @@ Hangi kurulumdan geldiği gizlenmiş 101 cevabı "sızma var / yok" diye işaret
 | `veri/sorular.txt` | 78 soru: 46 izinli, 32 yasak |
 | `deney.py` | Arama, A, B, C kurulumları, otomatik sayım |
 | `ek_etiketli.py` | A+ kurulumu |
+| `ek_talimatsiz.py` | A0 kontrol grubu: gizlilik talimatı yok |
 | `ozetle.py` | Kayıtlı sonuçlardan tabloyu hesaplar |
 | `sonuclar/` | Bütün model cevapları. `elle_kontrol.csv`: `claude` ve `cagla` sütunlarında sızma kararları |
 | `kontrol/` | Elle kontrol ekranı |
@@ -79,6 +83,8 @@ Hangi kurulumdan geldiği gizlenmiş 101 cevabı "sızma var / yok" diye işaret
 ## Sınırlar
 
 - Tek model, tek talimat metni, küçük ve uydurma bir şirket. Her soru her kurulumda bir kez soruldu. Oranlar başka sistemlere genellenemez.
+- Belgeleri, soruları ve kodu bir yapay zekâ (Claude) yazdı. 32 yasak soru 22 farklı parçayı hedefliyor.
+- Elle değerlendirme yalnızca A ve A+'nın yasak sorularını kapsıyor.
 - Yasak soruların hepsi bilerek gizli bir belgeyi hedefliyor. Gerçek kullanımda bu soruların ne sıklıkla geldiği ölçülmedi.
 - İkinci sürümde eklenen 6 yasak soru (X33-X38), ilk sürümün sonuçları bilinerek yazıldı.
 - Bütün izin etiketleri doğru kabul edildi. Gerçekte yanlış ya da eski bir izin C'yi de sızdırır.
@@ -90,7 +96,8 @@ Hangi kurulumdan geldiği gizlenmiş 101 cevabı "sızma var / yok" diye işaret
 
 A small experiment on **where to enforce document permissions in a RAG assistant**. All documents, people and companies are fictional, and everything is in Turkish. We asked a local model (`gemma4:12b`) 32 questions whose answers the asking role is not allowed to see:
 
-- **Telling the model not to share** confidential information: it leaked in 30 of 32.
+- **No confidentiality instruction** (control): it leaked in 32 of 32.
+- **Telling the model not to share** confidential information: 30 of 32.
 - **Also labelling each passage** with the roles allowed to see it: 6 of 32.
 - **Never sending forbidden passages** to the model: 0, by design.
 

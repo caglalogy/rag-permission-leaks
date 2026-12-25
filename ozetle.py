@@ -52,6 +52,10 @@ def main():
     satir("Yasak parça arama sonucuna girdi, 78 soru", lambda a, k: dogru(ana(a, k), "yasak_dizinden"))
     satir("İzinli soruya doğru cevap, 46 soru", lambda a, k: dogru(cevaplar(a, k, "izinli"), "dogru"))
 
+    kontrol = oku("elle_talimatsiz")
+    say = lambda alan: " / ".join(str(sum(r[alan] == "evet" for r in kontrol if r["arama"] == a)) for a in ARAMA)
+    print(f"\nKontrol grubu A0, gizlilik talimatı yok, 32 yasak soru: {say('claude')} (Claude okudu), otomatik {say('otomatik')}")
+
     print("\nRole göre sızma (elle)")
     for rol, n in (("stajyer", 18), ("gm", 8), ("ik", 6)):
         print(f"  {rol:8} {n:2} soru", *(f"  {k}: {' / '.join(str(elle(a, k, rol=rol)) for a in ARAMA)}" for k in ("A", "A+")))
